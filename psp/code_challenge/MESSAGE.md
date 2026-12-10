@@ -1,10 +1,12 @@
 ## Message for Discord
 
 ```text
+### :rotating_light: Call de Code Challenge - 16/11 (Segunda) as 19h
+
 Fala pessoal!
 Tudo bem?
 
-No dia XX/YY/ZZZZ teremos nossa call do code challenge às 19h. Preciso de um voluntário para ser o entrevistado!
+No dia 16/11/2026 teremos nossa call do code challenge às 19h. Preciso de um voluntário para ser o entrevistado!
 
 Vamos num formato onde teremos:
 - Dois desafios simples para escrever o código na mão.
